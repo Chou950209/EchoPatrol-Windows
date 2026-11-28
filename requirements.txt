@@ -1,7 +1,0 @@
-streamlit>=1.41,<2
-numpy>=1.26,<3
-onnxruntime>=1.21,<2
-huggingface_hub>=0.31,<2
-matplotlib>=3.8,<4
-scipy>=1.12,<2
-reportlab>=4.2,<5
