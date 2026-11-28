@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.onnx
+.env
+.streamlit/secrets.toml
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.flac
+.live-env/
+*.ogg
+*.webm
+*.mov
+*.aac
